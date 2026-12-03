@@ -21,7 +21,7 @@ Given an integer  `n` , return  *all distinct solutions to the  **n-queens puzzl
 
 Each solution contains a distinct board configuration of the n-queens' placement, where  `'Q'`  and  `'.'`  both indicate a queen and an empty space, respectively.
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
  ![image](https://assets.leetcode.com/uploads/2020/11/13/queens.jpg) 
 
