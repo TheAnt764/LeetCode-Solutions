@@ -1,6 +1,6 @@
 # 📝 22. Generate Parentheses (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/generate-parentheses)
+🔗 [Problem Link](https://leetcode.com/problems/generate-parentheses/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
@@ -8,8 +8,8 @@
 String, Dynamic Programming, Backtracking, Bracket Sequences
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 2 ms
+- **Memory:** 13.1 MB
 
 ---
 
@@ -17,7 +17,7 @@ String, Dynamic Programming, Backtracking, Bracket Sequences
 
 Given  `n`  pairs of parentheses, write a function to  *generate all combinations of well-formed parentheses* .
 
-OriginalC++ **Example 1:**
+**Example 1:**
 
 ```
 Input: n = 3
