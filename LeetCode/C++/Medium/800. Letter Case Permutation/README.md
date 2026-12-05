@@ -8,8 +8,8 @@
 String, Backtracking, Bit Manipulation
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 2 ms
+- **Memory:** 14.3 MB
 
 ---
 
