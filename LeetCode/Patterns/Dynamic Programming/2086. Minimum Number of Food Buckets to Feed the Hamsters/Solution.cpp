@@ -6,8 +6,9 @@ public:
         return f;
     }
     int minimumBuckets(string h) {
-        if(h.length()==0 )return -1;
-        
+        if(h.length()==0 )return 0;
+        if(h.length()==1 && h[0] == '.')return 0;
+        if(h.length()==1 && h[0] == 'H')return -1;
         if(h[0]=='H' && h[1]=='H')return -1;
         if(h[h.length()-1]=='H' && h[h.length()-2]=='H')return -1;
         string copy = h;
