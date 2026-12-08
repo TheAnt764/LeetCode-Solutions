@@ -1,7 +1,7 @@
 class Solution {
 public:
     int minimumAverageDifference(vector<int>& nums) {
-        int n = static_cast<int>(nums.size());
+        int n = nums.size();
         vector<long long> pre(n, 0);
         vector<long long> suf(n, 0);
 
