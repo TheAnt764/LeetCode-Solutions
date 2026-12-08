@@ -9,7 +9,7 @@ Array, Two Pointers, Greedy
 
 ### 🚀 Performance
 - **Runtime:** 1 ms
-- **Memory:** 63 MB
+- **Memory:** 62.9 MB
 
 ---
 
