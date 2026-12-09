@@ -1,6 +1,6 @@
 # 📝 1710. Maximum Units on a Truck (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/maximum-units-on-a-truck)
+🔗 [Problem Link](https://leetcode.com/problems/maximum-units-on-a-truck/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
