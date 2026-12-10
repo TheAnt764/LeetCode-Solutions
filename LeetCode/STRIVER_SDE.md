@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 4 / 76 (5.3%)
+- **Completed:** 5 / 76 (6.6%)
 
 ---
 
@@ -66,7 +66,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Next Greater Element I
 - [ ] Next Greater Element II
 - [ ] Largest Rectangle in Histogram
-- [ ] Sliding Window Maximum
+- [x] [Sliding Window Maximum](./C++/Hard/Sliding Window Maximum/)
 - [ ] Min Stack
 - [ ] Rotting Oranges
 - [ ] Daily Temperatures
