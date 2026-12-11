@@ -1,6 +1,7 @@
 class Solution {
 public:
     string longestCommonPrefix(vector<string>& strs) {
+        if(strs.size()==1)return strs[0];
         string ans = "";
         int a = strs[0].length()-1;
         int b = 0;
